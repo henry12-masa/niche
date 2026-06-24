@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>超ニッチ資格クイズ｜海事・森林・土壌・潜水・温泉など200問</title>
+  <meta name="description" content="超ニッチ資格をまとめたクイズサイト。海事代理士、樹木医、土壌医、ビオトープ管理士、潜水士、唎酒師、温泉ソムリエ、森林インストラクター、航空無線通信士、愛玩動物看護師など全200問からランダム50問を出題します。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <button id="homeBtn" class="home-btn" type="button">ホームに戻る</button>
+      <div>
+        <p class="badge">超ニッチ資格クイズ</p>
+        <h1>海事・森林・土壌・潜水・温泉など 超ニッチ資格クイズ</h1>
+        <p class="lead">全200問からランダム50問を出題。回答後は自動で次の問題へ進みます。</p>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="ad ad-left"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8398161859137802"
+     crossorigin="anonymous"></script>
+<!-- チェス -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-8398161859137802"
+     data-ad-slot="5599163841"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></aside>
+
+    <main class="main">
+      <section id="homeScreen" class="card">
+        <h2>資格を選択してください</h2>
+        <p class="muted">「総合ミックス」は全200問から50問、各資格は収録問題から出題します。</p>
+        <div id="examGrid" class="exam-grid"></div>
+      </section>
+
+      <section id="quizScreen" class="card hidden">
+        <div class="quiz-top">
+          <div>
+            <p id="examTitle" class="badge"></p>
+            <h2 id="questionTitle">問題</h2>
+          </div>
+          <div class="score-box">
+            <span id="progressText">0 / 50</span>
+            <strong id="scoreText">正解 0</strong>
+          </div>
+        </div>
+        <div class="bar"><div id="barFill"></div></div>
+        <p id="questionText" class="question"></p>
+        <div id="choices" class="choices"></div>
+        <div id="feedback" class="feedback hidden"></div>
+      </section>
+
+      <section id="resultScreen" class="card hidden result">
+        <p class="badge">結果</p>
+        <h2 id="resultTitle">お疲れさまでした</h2>
+        <p id="resultScore" class="result-score"></p>
+        <div class="result-actions">
+          <button id="retryBtn" class="primary" type="button">もう一度挑戦</button>
+          <button id="backHomeBtn" type="button">ホームへ戻る</button>
+        </div>
+      </section>
+    </main>
+
+    <aside class="ad ad-right"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8398161859137802"
+     crossorigin="anonymous"></script>
+<!-- チェス -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-8398161859137802"
+     data-ad-slot="5599163841"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></aside>
+  </div>
+
+  <footer>
+    <p>© 超ニッチ資格クイズ</p>
+  </footer>
+
+  <script src="data/questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
